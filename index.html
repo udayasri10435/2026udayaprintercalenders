@@ -1,0 +1,2474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udaya Printers - Premium 2026 Calendar Printing Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for Color Scheme */
+        
+         :root {
+            --primary: #1a5276;
+            --primary-light: #2c7fb8;
+            --primary-dark: #0e2a3d;
+            --secondary: #f39c12;
+            --secondary-light: #f8c471;
+            --secondary-dark: #b9770e;
+            --accent: #e74c3c;
+            --accent-light: #ec7063;
+            --accent-dark: #c0392b;
+            --light: #f8f9fa;
+            --dark: #2c3e50;
+            --success: #27ae60;
+            --warning: #f1c40f;
+            --info: #3498db;
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-light) 100%);
+            --gradient-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.05);
+            --shadow-medium: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 15px 35px rgba(0, 0, 0, 0.15);
+            --transition-fast: 0.3s ease;
+            --transition-medium: 0.5s ease;
+            --transition-slow: 0.8s ease;
+        }
+        /* Global Reset and Base Styles */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 10% 20%, rgba(26, 82, 118, 0.05) 0%, transparent 20%), radial-gradient(circle at 90% 80%, rgba(243, 156, 18, 0.05) 0%, transparent 20%);
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .section-padding {
+            padding: 6rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            display: inline-block;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-secondary);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            max-width: 700px;
+            margin: 1rem auto 0;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition-fast);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: var(--transition-fast);
+            z-index: -1;
+        }
+        
+        .btn:hover::before {
+            width: 100%;
+        }
+        
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: 0 5px 15px rgba(26, 82, 118, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(26, 82, 118, 0.4);
+        }
+        
+        .btn-secondary {
+            background: var(--gradient-secondary);
+            color: white;
+            box-shadow: 0 5px 15px rgba(243, 156, 18, 0.3);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(243, 156, 18, 0.4);
+        }
+        
+        .btn-accent {
+            background: var(--gradient-accent);
+            color: white;
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+        }
+        
+        .btn-accent:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(231, 76, 60, 0.4);
+        }
+        /* Header Styles with Advanced Animation */
+        
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-light);
+            z-index: 1000;
+            transition: var(--transition-medium);
+        }
+        
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow-medium);
+            padding: 0.5rem 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+            transition: var(--transition-medium);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-right: 10px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin: 0;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 700;
+        }
+        
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-secondary);
+            transition: var(--transition-medium);
+        }
+        
+        .logo:hover::after {
+            width: 100%;
+        }
+        
+        nav ul {
+            display: flex;
+            align-items: center;
+        }
+        
+        nav ul li {
+            margin-left: 2rem;
+            position: relative;
+        }
+        
+        nav ul li a {
+            font-weight: 500;
+            color: var(--dark);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-secondary);
+            transition: var(--transition-fast);
+        }
+        
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: var(--primary);
+        }
+        
+        nav ul li a:hover::after,
+        nav ul li a.active::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        /* Hero Section with Parallax Effect */
+        
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            background: var(--gradient-primary);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            opacity: 0.2;
+            z-index: -1;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+            animation: textGlow 3s infinite alternate;
+        }
+        
+        @keyframes textGlow {
+            from {
+                text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+            }
+            to {
+                text-shadow: 2px 2px 20px rgba(243, 156, 18, 0.5), 0 0 30px rgba(243, 156, 18, 0.4);
+            }
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+        }
+        
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: float 15s infinite linear;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(180deg);
+            }
+            100% {
+                transform: translateY(0) rotate(360deg);
+            }
+        }
+        /* Branches Section with Interactive Cards */
+        
+        .branches {
+            background-color: white;
+            position: relative;
+        }
+        
+        .branch-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        
+        .branch-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .branch-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: var(--gradient-primary);
+            transition: var(--transition-medium);
+            z-index: -1;
+        }
+        
+        .branch-card:hover::before {
+            height: 100%;
+        }
+        
+        .branch-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-heavy);
+            color: white;
+        }
+        
+        .branch-card:hover h3,
+        .branch-card:hover p,
+        .branch-card:hover .contact-info a {
+            color: white;
+        }
+        
+        .branch-card.main {
+            border-top: 5px solid var(--secondary);
+        }
+        
+        .branch-card h3 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            transition: var(--transition-fast);
+        }
+        
+        .branch-card h3 i {
+            margin-right: 10px;
+            color: var(--secondary);
+            transition: var(--transition-fast);
+        }
+        
+        .branch-card:hover h3 i {
+            color: white;
+        }
+        
+        .branch-card p {
+            margin-bottom: 1rem;
+            transition: var(--transition-fast);
+        }
+        
+        .contact-info {
+            margin-top: 1.5rem;
+        }
+        
+        .contact-info p {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            margin-right: 10px;
+            width: 20px;
+            color: var(--secondary);
+            transition: var(--transition-fast);
+        }
+        
+        .branch-card:hover .contact-info i {
+            color: white;
+        }
+        
+        .contact-info a {
+            color: var(--primary);
+            transition: var(--transition-fast);
+        }
+        
+        .note {
+            background-color: rgba(243, 156, 18, 0.1);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            border-left: 4px solid var(--secondary);
+            transition: var(--transition-fast);
+        }
+        
+        .branch-card:hover .note {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-left-color: white;
+        }
+        
+        .policy-notice {
+            background: var(--gradient-secondary);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 3rem;
+            text-align: center;
+            box-shadow: var(--shadow-medium);
+            animation: pulse 3s infinite;
+        }
+        /* Products Section with Advanced Animations */
+        
+        .products {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .products::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(26, 82, 118, 0.05) 0%, transparent 70%);
+            transform: rotate(30deg);
+            z-index: 0;
+        }
+        
+        .product-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition-medium);
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-heavy);
+        }
+        
+        .product-image {
+            height: 220px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transition: var(--transition-fast);
+        }
+        
+        .product-card:hover .product-image::before {
+            opacity: 1;
+        }
+        
+        .product-content {
+            padding: 2rem;
+        }
+        
+        .product-content h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .product-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        
+        .pricing {
+            margin-top: 1.5rem;
+        }
+        
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px dashed #eee;
+            transition: var(--transition-fast);
+        }
+        
+        .product-card:hover .price-item {
+            border-bottom-color: rgba(26, 82, 118, 0.1);
+        }
+        /* Features Section with Hover Effects */
+        
+        .features {
+            background-color: white;
+            position: relative;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .feature-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: var(--gradient-primary);
+            transition: var(--transition-medium);
+            z-index: -1;
+        }
+        
+        .feature-item:hover::before {
+            height: 100%;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-heavy);
+            color: white;
+        }
+        
+        .feature-item:hover .feature-icon,
+        .feature-item:hover h3,
+        .feature-item:hover p {
+            color: white;
+        }
+        
+        .feature-icon {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            transition: var(--transition-fast);
+        }
+        
+        .feature-item h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+            transition: var(--transition-fast);
+        }
+        
+        .feature-item p {
+            color: #666;
+            transition: var(--transition-fast);
+        }
+        /* Contact Section with Interactive Elements */
+        
+        .contact {
+            background: var(--gradient-primary);
+            color: white;
+            position: relative;
+        }
+        
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .contact .section-title h2 {
+            color: white;
+        }
+        
+        .contact .section-title h2::after {
+            background: var(--gradient-secondary);
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition-medium);
+        }
+        
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .contact-info-card h3 {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info-card h3 i {
+            margin-right: 10px;
+            color: var(--secondary-light);
+        }
+        
+        .contact-details {
+            margin-top: 1.5rem;
+        }
+        
+        .contact-details p {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-details i {
+            margin-right: 10px;
+            width: 20px;
+            color: var(--secondary-light);
+        }
+        /* Footer with Enhanced Design */
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 0 2rem;
+            position: relative;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-column h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--gradient-secondary);
+        }
+        
+        .footer-column p {
+            color: #bbb;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+        
+        .footer-column ul li i {
+            margin-right: 10px;
+            width: 20px;
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition-fast);
+        }
+        
+        .social-links a:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        /* Back to Top Button */
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-medium);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-medium);
+            z-index: 999;
+        }
+        
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-heavy);
+        }
+        /* Loading Animation */
+        
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .loader {
+            width: 80px;
+            height: 80px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        /* Particle Animation */
+        
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .particle {
+            position: absolute;
+            background: rgba(26, 82, 118, 0.1);
+            border-radius: 50%;
+            animation: float-particle 20s infinite linear;
+        }
+        
+        @keyframes float-particle {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+            }
+            33% {
+                transform: translateY(-30vh) translateX(20vw) rotate(120deg);
+            }
+            66% {
+                transform: translateY(10vh) translateX(-20vw) rotate(240deg);
+            }
+            100% {
+                transform: translateY(0) translateX(0) rotate(360deg);
+            }
+        }
+        /* NEW ANIMATIONS */
+        /* 3D Card Flip Animation */
+        
+        .flip-card {
+            perspective: 1000px;
+            height: 400px;
+        }
+        
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+        
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .flip-card-front,
+        .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        
+        .flip-card-front {
+            background: var(--gradient-primary);
+            color: white;
+        }
+        
+        .flip-card-back {
+            background: var(--gradient-secondary);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        /* Typing Animation */
+        
+        .typing-animation {
+            overflow: hidden;
+            border-right: .15em solid var(--secondary);
+            white-space: nowrap;
+            margin: 0 auto;
+            letter-spacing: .15em;
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+        }
+        
+        @keyframes typing {
+            from {
+                width: 0
+            }
+            to {
+                width: 100%
+            }
+        }
+        
+        @keyframes blink-caret {
+            from,
+            to {
+                border-color: transparent
+            }
+            50% {
+                border-color: var(--secondary);
+            }
+        }
+        /* Bounce Animation */
+        
+        .bounce {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+        /* Shake Animation */
+        
+        .shake:hover {
+            animation: shake 0.5s;
+            animation-iteration-count: infinite;
+        }
+        
+        @keyframes shake {
+            0% {
+                transform: translate(1px, 1px) rotate(0deg);
+            }
+            10% {
+                transform: translate(-1px, -2px) rotate(-1deg);
+            }
+            20% {
+                transform: translate(-3px, 0px) rotate(1deg);
+            }
+            30% {
+                transform: translate(3px, 2px) rotate(0deg);
+            }
+            40% {
+                transform: translate(1px, -1px) rotate(1deg);
+            }
+            50% {
+                transform: translate(-1px, 2px) rotate(-1deg);
+            }
+            60% {
+                transform: translate(-3px, 1px) rotate(0deg);
+            }
+            70% {
+                transform: translate(3px, 1px) rotate(-1deg);
+            }
+            80% {
+                transform: translate(-1px, -1px) rotate(1deg);
+            }
+            90% {
+                transform: translate(1px, 2px) rotate(0deg);
+            }
+            100% {
+                transform: translate(1px, -2px) rotate(-1deg);
+            }
+        }
+        /* Rotate Animation */
+        
+        .rotate {
+            animation: rotate 10s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        /* Fade In Animation */
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Slide In Animation */
+        
+        .slide-in-left {
+            transform: translateX(-100%);
+            opacity: 0;
+            transition: transform 0.8s ease, opacity 0.8s ease;
+        }
+        
+        .slide-in-left.visible {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        
+        .slide-in-right {
+            transform: translateX(100%);
+            opacity: 0;
+            transition: transform 0.8s ease, opacity 0.8s ease;
+        }
+        
+        .slide-in-right.visible {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        /* Zoom In Animation */
+        
+        .zoom-in {
+            transform: scale(0.8);
+            opacity: 0;
+            transition: transform 0.6s ease, opacity 0.6s ease;
+        }
+        
+        .zoom-in.visible {
+            transform: scale(1);
+            opacity: 1;
+        }
+        /* Color Change Animation */
+        
+        .color-change {
+            animation: colorChange 5s infinite alternate;
+        }
+        
+        @keyframes colorChange {
+            0% {
+                color: var(--primary);
+            }
+            25% {
+                color: var(--secondary);
+            }
+            50% {
+                color: var(--accent);
+            }
+            75% {
+                color: var(--success);
+            }
+            100% {
+                color: var(--info);
+            }
+        }
+        /* Hover Lift Animation */
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        /* Gradient Border Animation */
+        
+        .gradient-border {
+            position: relative;
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+        }
+        
+        .gradient-border::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary), var(--accent), var(--success));
+            border-radius: 17px;
+            z-index: -1;
+            animation: borderAnimation 3s ease infinite;
+            background-size: 400% 400%;
+        }
+        
+        @keyframes borderAnimation {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        /* NEW ADVANCED ANIMATIONS */
+        /* Morphing Background */
+        
+        .morphing-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            opacity: 0.1;
+        }
+        
+        .morphing-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            filter: blur(40px);
+            animation: morph 15s ease-in-out infinite;
+        }
+        
+        @keyframes morph {
+            0%,
+            100% {
+                border-radius: 50%;
+                transform: scale(1) rotate(0deg);
+            }
+            25% {
+                border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+                transform: scale(1.2) rotate(90deg);
+            }
+            50% {
+                border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+                transform: scale(1.1) rotate(180deg);
+            }
+            75% {
+                border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%;
+                transform: scale(1.3) rotate(270deg);
+            }
+        }
+        /* Text Reveal Animation */
+        
+        .text-reveal {
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .text-reveal::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            animation: textReveal 2s ease forwards;
+            transform: translateX(-100%);
+        }
+        
+        @keyframes textReveal {
+            0% {
+                transform: translateX(-100%);
+            }
+            50% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(100%);
+            }
+        }
+        /* Glitch Effect */
+        
+        .glitch {
+            position: relative;
+            animation: glitch 5s infinite;
+        }
+        
+        .glitch::before,
+        .glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .glitch::before {
+            animation: glitch-top 1s infinite;
+            clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+            -webkit-clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+        }
+        
+        .glitch::after {
+            animation: glitch-bottom 1.5s infinite;
+            clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+            -webkit-clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+        }
+        
+        @keyframes glitch {
+            2%,
+            64% {
+                transform: translate(2px, 0) skew(0deg);
+            }
+            4%,
+            60% {
+                transform: translate(-2px, 0) skew(0deg);
+            }
+            62% {
+                transform: translate(0, 0) skew(5deg);
+            }
+        }
+        
+        @keyframes glitch-top {
+            2%,
+            64% {
+                transform: translate(2px, -2px);
+            }
+            4%,
+            60% {
+                transform: translate(-2px, 2px);
+            }
+            62% {
+                transform: translate(13px, -1px) skew(-13deg);
+            }
+        }
+        
+        @keyframes glitch-bottom {
+            2%,
+            64% {
+                transform: translate(-2px, 0);
+            }
+            4%,
+            60% {
+                transform: translate(-2px, 0);
+            }
+            62% {
+                transform: translate(-22px, 5px) skew(21deg);
+            }
+        }
+        /* Neon Glow */
+        
+        .neon-glow {
+            color: #fff;
+            text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px var(--secondary), 0 0 40px var(--secondary), 0 0 80px var(--secondary), 0 0 90px var(--secondary), 0 0 100px var(--secondary), 0 0 150px var(--secondary);
+            animation: neon-flicker 2s infinite alternate;
+        }
+        
+        @keyframes neon-flicker {
+            0%,
+            18%,
+            22%,
+            25%,
+            53%,
+            57%,
+            100% {
+                text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px var(--secondary), 0 0 40px var(--secondary), 0 0 80px var(--secondary), 0 0 90px var(--secondary), 0 0 100px var(--secondary), 0 0 150px var(--secondary);
+            }
+            20%,
+            24%,
+            55% {
+                text-shadow: none;
+            }
+        }
+        /* Liquid Fill Animation */
+        
+        .liquid-fill {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .liquid-fill::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: var(--gradient-secondary);
+            z-index: -1;
+            animation: liquidFill 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes liquidFill {
+            0% {
+                height: 0;
+                border-radius: 0 0 50% 50%;
+            }
+            100% {
+                height: 100%;
+                border-radius: 0;
+            }
+        }
+        /* 3D Parallax Cards */
+        
+        .parallax-card {
+            transform-style: preserve-3d;
+            transition: transform 0.5s ease;
+        }
+        
+        .parallax-card:hover {
+            transform: rotateY(10deg) rotateX(10deg);
+        }
+        
+        .parallax-card .card-content {
+            transform: translateZ(50px);
+        }
+        /* Matrix Rain Effect */
+        
+        .matrix-rain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.05;
+        }
+        
+        .matrix-character {
+            position: absolute;
+            color: var(--secondary);
+            font-family: monospace;
+            animation: matrixFall linear infinite;
+        }
+        
+        @keyframes matrixFall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+        /* Hologram Effect */
+        
+        .hologram {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hologram::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient( 45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: hologramScan 3s linear infinite;
+        }
+        
+        @keyframes hologramScan {
+            0% {
+                transform: translateY(-100%) rotate(45deg);
+            }
+            100% {
+                transform: translateY(100%) rotate(45deg);
+            }
+        }
+        /* Fireworks Animation */
+        
+        .fireworks {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+        
+        .firework {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            animation: fireworkExplode 2s ease-out forwards;
+        }
+        
+        @keyframes fireworkExplode {
+            0% {
+                transform: translate(var(--x), var(--y)) scale(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--x), var(--y)) scale(1);
+                opacity: 0;
+            }
+        }
+        /* Magnetic Button Effect */
+        
+        .magnetic-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .magnetic-btn::before {
+            content: '';
+            position: absolute;
+            top: var(--y);
+            left: var(--x);
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s;
+        }
+        
+        .magnetic-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        /* Infinite Scroll Text */
+        
+        .infinite-scroll {
+            display: flex;
+            animation: infiniteScroll 20s linear infinite;
+        }
+        
+        @keyframes infiniteScroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        /* Ripple Effect */
+        
+        .ripple {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .ripple::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            transform: translate(-50%, -50%);
+            animation: rippleEffect 1s ease-out;
+        }
+        
+        @keyframes rippleEffect {
+            to {
+                width: 200px;
+                height: 200px;
+                opacity: 0;
+            }
+        }
+        /* Staggered Animation */
+        
+        .stagger-item {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: staggerFadeIn 0.6s ease forwards;
+        }
+        
+        @keyframes staggerFadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Media Queries for Responsiveness */
+        
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                padding: 1rem 0;
+            }
+            nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background: white;
+                box-shadow: var(--shadow-heavy);
+                transition: var(--transition-medium);
+                z-index: 1001;
+                padding: 2rem;
+            }
+            nav.active {
+                right: 0;
+            }
+            nav ul {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            nav ul li {
+                margin: 1rem 0;
+            }
+            .mobile-menu-btn {
+                display: block;
+                z-index: 1002;
+            }
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            .hero p {
+                font-size: 1.1rem;
+            }
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn {
+                width: 100%;
+                max-width: 250px;
+            }
+            .section-padding {
+                padding: 4rem 0;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            .branch-card,
+            .product-card,
+            .feature-item,
+            .contact-info-card {
+                padding: 1.5rem;
+            }
+        }
+        /* Print-specific styles */
+        
+        @media print {
+            header,
+            footer,
+            .back-to-top,
+            .hero-btns {
+                display: none;
+            }
+            .hero {
+                background: white;
+                color: black;
+                min-height: auto;
+                padding: 2rem 0;
+            }
+            .hero::before {
+                display: none;
+            }
+            .section-padding {
+                padding: 2rem 0;
+            }
+            .branch-card,
+            .product-card,
+            .feature-item {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Advanced Background Effects -->
+    <div class="morphing-bg" id="morphingBg"></div>
+    <div class="matrix-rain" id="matrixRain"></div>
+    <div class="fireworks" id="fireworks"></div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-print logo-icon"></i>
+                    <h1 class="neon-glow">Udaya Printers</h1>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="#home" class="active ripple">Home</a></li>
+                        <li><a href="#branches" class="ripple">Branches</a></li>
+                        <li><a href="#products" class="ripple">Products</a></li>
+                        <li><a href="#features" class="ripple">Features</a></li>
+                        <li><a href="#contact" class="ripple">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-elements" id="floatingElements"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="typing-animation glitch" data-text="2026 Calendar Printing Services">2026 Calendar Printing Services</h2>
+                <p class="text-reveal">High-quality calendar printing for businesses and individuals. Multiple formats, colors, and sizes available with bulk order discounts.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary bounce magnetic-btn">Order Now</a>
+                    <a href="#products" class="btn btn-secondary shake magnetic-btn">View Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="branches section-padding" id="branches">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="color-change">Our Branches</h2>
+                <p>Visit any of our branches for inquiries, but remember all orders must be collected from our Pussella Main Branch</p>
+            </div>
+            <div class="branch-cards">
+                <div class="branch-card main hover-lift fade-in parallax-card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Pussella - Main Branch</h3>
+                        <p><strong>Location:</strong> 335, Depalagodalla, Pussella, Parakaduwa</p>
+                        <div class="contact-info">
+                            <p><i class="fas fa-phone"></i> <a href="tel:0788407189">078 840 7189</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:0766107189">076 610 7189</a></p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:udayaprinter.gamini@gmail.com">udayaprinter.gamini@gmail.com</a></p>
+                        </div>
+                        <div class="note">
+                            <strong>Important:</strong> All orders must be collected from this branch
+                        </div>
+                    </div>
+                </div>
+
+                <div class="branch-card hover-lift fade-in parallax-card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Kuruwita Branch</h3>
+                        <p><strong>Location:</strong> No. 21, 2nd Mall, Kuruwita</p>
+                        <div class="contact-info">
+                            <p><i class="fas fa-phone"></i> <a href="tel:0717007189">071 700 7189</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:0787007189">078 700 7189</a></p>
+                        </div>
+                        <div class="note">
+                            <strong>Note:</strong> Information/inquiry only
+                        </div>
+                    </div>
+                </div>
+
+                <div class="branch-card hover-lift fade-in parallax-card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Ratnapura Branch</h3>
+                        <p><strong>Location:</strong> Panukalapitiya, Ratnapura</p>
+                        <div class="note">
+                            <strong>Note:</strong> Information/inquiry only
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-notice zoom-in gradient-border">
+                <h3><i class="fas fa-exclamation-circle"></i> ORDER POLICY</h3>
+                <p>Orders can be placed through any branch contact, but <strong>all orders must be collected from the Pussella Main Branch only</strong>. Other branches are for inquiries and information only.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="color-change">Calendar Products & Pricing</h2>
+                <p>Explore our wide range of calendar products with competitive pricing and bulk order discounts</p>
+            </div>
+            <div class="product-cards">
+                <div class="product-card hover-lift fade-in hologram">
+                    <div class="product-image">
+                        <i class="fas fa-calendar-alt rotate"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Monthly Calendar - Large Size</h3>
+                        <p>27" × 17" wall calendar with premium printing quality</p>
+                        <div class="pricing">
+                            <div class="price-item">
+                                <span>One Color:</span>
+                                <span>Rs. 255 - 270</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Two Color:</span>
+                                <span>Rs. 180 - 210</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Three Color:</span>
+                                <span>Rs. 100 - 130</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Four Color:</span>
+                                <span>Contact for pricing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card fade-in">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fas fa-calendar-day" style="font-size: 4rem; margin-bottom: 1.5rem;"></i>
+                            <h3>Monthly Calendar - 12 Leaves</h3>
+                            <p>17" × 23" format with individual monthly pages</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Pricing Details</h3>
+                            <div class="pricing" style="text-align: left; width: 100%;">
+                                <div class="price-item">
+                                    <span>One Color:</span>
+                                    <span>Rs. 200 - 210</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>Two Color:</span>
+                                    <span>Rs. 190</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>Three Color:</span>
+                                    <span>Rs. 200</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>Four Color:</span>
+                                    <span>Rs. 210</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card hover-lift fade-in liquid-fill">
+                    <div class="product-image">
+                        <i class="fas fa-calendar-week"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Two Month Calendar - 6 Leaves</h3>
+                        <p>23" × 17" format showing two months per page</p>
+                        <div class="pricing">
+                            <div class="price-item">
+                                <span>One Color:</span>
+                                <span>Rs. 100</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Two Color:</span>
+                                <span>Rs. 110</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Three Color:</span>
+                                <span>Rs. 120</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Four Color:</span>
+                                <span>Rs. 130</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card hover-lift fade-in">
+                    <div class="product-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Picture Calendar</h3>
+                        <p>17" × 23" with full-color images and premium paper</p>
+                        <div class="pricing">
+                            <div class="price-item">
+                                <span>Four Color:</span>
+                                <span>Rs. 45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card hover-lift fade-in">
+                    <div class="product-image">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Table Calendar - Desk Type</h3>
+                        <p>6" × 10" with thick paper and lamination</p>
+                        <div class="pricing">
+                            <div class="price-item">
+                                <span>Four Color:</span>
+                                <span>Rs. 35</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="color-change">Key Features & Services</h2>
+                <p>Discover why Udaya Printers is the preferred choice for calendar printing services</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.1s">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>2026 Calendar Production</h3>
+                    <p>Ready for the new year with updated designs and accurate dates</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.2s">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Wall Hanging Hardware</h3>
+                    <p>Pre-installed metal hangers included for easy display</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.3s">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Quality Materials</h3>
+                    <p>Thick paper options with lamination available for durability</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.4s">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Multiple Color Options</h3>
+                    <p>1 to 4 color printing available for customized designs</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.5s">
+                    <div class="feature-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3>Various Formats</h3>
+                    <p>Wall, picture, and desktop calendars to suit all needs</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.6s">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Bulk Order Discounts</h3>
+                    <p>Tiered pricing based on quantity for cost savings</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.7s">
+                    <div class="feature-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3>Custom Printing</h3>
+                    <p>Personalized designs for your specific requirements</p>
+                </div>
+
+                <div class="feature-item hover-lift fade-in stagger-item" style="animation-delay: 0.8s">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Multiple Contact Points</h3>
+                    <p>3 branches for your convenience and accessibility</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for inquiries, orders, or any assistance you may need</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info-card hover-lift fade-in">
+                    <h3><i class="fas fa-info-circle"></i> Order Information</h3>
+                    <p>Place your order through any of our branch contacts. Remember that all orders must be collected from our Pussella Main Branch.</p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> udayaprinter.gamini@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> <strong>Business Hours:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><i class="fas fa-calendar-alt"></i> <strong>Days:</strong> Monday - Saturday</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card hover-lift fade-in">
+                    <h3><i class="fas fa-phone-alt"></i> Phone Contacts</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Pussella (Main):</strong></p>
+                        <p><i class="fas fa-phone"></i> 078 840 7189</p>
+                        <p><i class="fas fa-phone"></i> 076 610 7189</p>
+
+                        <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> <strong>Kuruwita:</strong></p>
+                        <p><i class="fas fa-phone"></i> 071 700 7189</p>
+                        <p><i class="fas fa-phone"></i> 078 700 7189</p>
+
+                        <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> <strong>Ratnapura:</strong></p>
+                        <p><i class="fas fa-info-circle"></i> Information/Inquiry only</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column fade-in">
+                    <h3>Udaya Printers</h3>
+                    <p>Your trusted partner for high-quality 2026 calendar printing services with multiple branches for your convenience. We've been serving customers since 1990 with excellence and reliability.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column fade-in">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#branches"><i class="fas fa-chevron-right"></i> Branches</a></li>
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Features</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column fade-in">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> udayaprinter.gamini@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Pussella: 078 840 7189</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Kuruwita: 071 700 7189</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ratnapura: Information only</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 1990-2025 Udaya Printers - Premium 2026 Calendar Printing Services. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // Wait for the DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize all components
+            initLoadingScreen();
+            initHeaderScroll();
+            initMobileMenu();
+            initBackToTop();
+            initFloatingElements();
+            initParticles();
+            initScrollAnimations();
+            initActiveNavLinks();
+            initMorphingBackground();
+            initMatrixRain();
+            initFireworks();
+            initMagneticButtons();
+            initRippleEffects();
+        });
+
+        // Loading Screen
+        function initLoadingScreen() {
+            const loadingScreen = document.getElementById('loadingScreen');
+            window.addEventListener('load', function() {
+                setTimeout(function() {
+                    loadingScreen.classList.add('hidden');
+                }, 1000);
+            });
+        }
+
+        // Header Scroll Effect
+        function initHeaderScroll() {
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        }
+
+        // Mobile Menu Toggle
+        function initMobileMenu() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const nav = document.getElementById('nav');
+
+            mobileMenuBtn.addEventListener('click', function() {
+                nav.classList.toggle('active');
+                mobileMenuBtn.innerHTML = nav.classList.contains('active') ?
+                    '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+            });
+
+            // Close mobile menu when clicking on a link
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    nav.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+        }
+
+        // Back to Top Button
+        function initBackToTop() {
+            const backToTop = document.getElementById('backToTop');
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('active');
+                } else {
+                    backToTop.classList.remove('active');
+                }
+            });
+
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Floating Elements in Hero Section
+        function initFloatingElements() {
+            const floatingElements = document.getElementById('floatingElements');
+            const elementCount = 15;
+
+            for (let i = 0; i < elementCount; i++) {
+                const element = document.createElement('div');
+                element.classList.add('floating-element');
+
+                // Random properties
+                const size = Math.random() * 60 + 20;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const animationDuration = Math.random() * 20 + 10;
+                const animationDelay = Math.random() * 5;
+
+                element.style.width = `${size}px`;
+                element.style.height = `${size}px`;
+                element.style.left = `${left}%`;
+                element.style.top = `${top}%`;
+                element.style.animationDuration = `${animationDuration}s`;
+                element.style.animationDelay = `${animationDelay}s`;
+
+                floatingElements.appendChild(element);
+            }
+        }
+
+        // Particle Background
+        function initParticles() {
+            const particles = document.getElementById('particles');
+            const particleCount = 30;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+
+                // Random properties
+                const size = Math.random() * 100 + 10;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const animationDuration = Math.random() * 30 + 20;
+                const animationDelay = Math.random() * 10;
+                const opacity = Math.random() * 0.1 + 0.05;
+
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${left}%`;
+                particle.style.top = `${top}%`;
+                particle.style.animationDuration = `${animationDuration}s`;
+                particle.style.animationDelay = `${animationDelay}s`;
+                particle.style.opacity = opacity;
+
+                particles.appendChild(particle);
+            }
+        }
+
+        // Scroll Animations
+        function initScrollAnimations() {
+            const animateOnScroll = function() {
+                const elements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .zoom-in');
+
+                elements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            };
+
+            // Run on scroll
+            window.addEventListener('scroll', animateOnScroll);
+            // Run once on load
+            animateOnScroll();
+        }
+
+        // Active Navigation Links
+        function initActiveNavLinks() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+
+            window.addEventListener('scroll', function() {
+                let current = '';
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+
+                    if (pageYOffset >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        // Morphing Background
+        function initMorphingBackground() {
+            const morphingBg = document.getElementById('morphingBg');
+            const shapeCount = 5;
+
+            for (let i = 0; i < shapeCount; i++) {
+                const shape = document.createElement('div');
+                shape.classList.add('morphing-shape');
+
+                // Random properties
+                const size = Math.random() * 300 + 100;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const animationDuration = Math.random() * 20 + 10;
+                const animationDelay = Math.random() * 5;
+                const hue = Math.random() * 360;
+
+                shape.style.width = `${size}px`;
+                shape.style.height = `${size}px`;
+                shape.style.left = `${left}%`;
+                shape.style.top = `${top}%`;
+                shape.style.animationDuration = `${animationDuration}s`;
+                shape.style.animationDelay = `${animationDelay}s`;
+                shape.style.background = `linear-gradient(45deg, hsl(${hue}, 70%, 50%), hsl(${hue + 40}, 70%, 50%))`;
+
+                morphingBg.appendChild(shape);
+            }
+        }
+
+        // Matrix Rain Effect
+        function initMatrixRain() {
+            const matrixRain = document.getElementById('matrixRain');
+            const characters = '01';
+            const characterCount = 100;
+
+            for (let i = 0; i < characterCount; i++) {
+                const character = document.createElement('div');
+                character.classList.add('matrix-character');
+                character.textContent = characters.charAt(Math.floor(Math.random() * characters.length));
+
+                // Random properties
+                const left = Math.random() * 100;
+                const animationDuration = Math.random() * 10 + 5;
+                const animationDelay = Math.random() * 10;
+                const fontSize = Math.random() * 20 + 10;
+
+                character.style.left = `${left}%`;
+                character.style.animationDuration = `${animationDuration}s`;
+                character.style.animationDelay = `${animationDelay}s`;
+                character.style.fontSize = `${fontSize}px`;
+
+                matrixRain.appendChild(character);
+            }
+        }
+
+        // Fireworks Animation
+        function initFireworks() {
+            const fireworks = document.getElementById('fireworks');
+
+            setInterval(function() {
+                if (Math.random() > 0.7) { // 30% chance to create firework
+                    createFirework();
+                }
+            }, 1000);
+
+            function createFirework() {
+                const fireworkCount = 30;
+                const x = Math.random() * 100;
+                const y = Math.random() * 100;
+
+                for (let i = 0; i < fireworkCount; i++) {
+                    const particle = document.createElement('div');
+                    particle.classList.add('firework');
+
+                    const angle = (i / fireworkCount) * Math.PI * 2;
+                    const distance = Math.random() * 100 + 50;
+                    const particleX = Math.cos(angle) * distance;
+                    const particleY = Math.sin(angle) * distance;
+
+                    particle.style.setProperty('--x', `${particleX}px`);
+                    particle.style.setProperty('--y', `${particleY}px`);
+                    particle.style.background = `hsl(${Math.random() * 360}, 100%, 50%)`;
+
+                    fireworks.appendChild(particle);
+
+                    // Remove particle after animation
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 2000);
+                }
+            }
+        }
+
+        // Magnetic Buttons
+        function initMagneticButtons() {
+            const magneticBtns = document.querySelectorAll('.magnetic-btn');
+
+            magneticBtns.forEach(btn => {
+                btn.addEventListener('mousemove', function(e) {
+                    const rect = btn.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    btn.style.setProperty('--x', `${x}px`);
+                    btn.style.setProperty('--y', `${y}px`);
+                });
+            });
+        }
+
+        // Ripple Effects
+        function initRippleEffects() {
+            const rippleElements = document.querySelectorAll('.ripple');
+
+            rippleElements.forEach(element => {
+                element.addEventListener('click', function(e) {
+                    // Remove existing ripple
+                    const existingRipple = element.querySelector('.ripple-effect');
+                    if (existingRipple) {
+                        existingRipple.remove();
+                    }
+
+                    // Create new ripple
+                    const ripple = document.createElement('span');
+                    ripple.classList.add('ripple-effect');
+
+                    const rect = element.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+
+                    ripple.style.width = ripple.style.height = `${size}px`;
+                    ripple.style.left = `${x}px`;
+                    ripple.style.top = `${y}px`;
+
+                    element.appendChild(ripple);
+
+                    // Remove ripple after animation
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>
